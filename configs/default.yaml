@@ -1,0 +1,9 @@
+tracts: data/census/tracts_2021.gpkg
+stops: data/gtfs/stops.geojson
+buffer_m: 400.0
+threshold_min: 45.0
+mlflow_uri: file:./mlruns
+mlflow_experiment: transit-equity
+wandb_project: transit-equity
+out: equity_report.json
+map_out: equity_map.html
